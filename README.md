@@ -65,4 +65,4 @@ The backend is organised into REST API modules for:
 
 ## Contributors
 
-Created by [ArfaaTaj-savas](https://github.com/ArfaaTaj-savas) , [urwashi-kumari](https://github.com/urwashi-kumari).
+Created by [ArfaaTaj-savas](https://github.com/ArfaaTaj-savas) , [urwashi-kumari](https://github.com/urwashi-kumari) and [PRAKRITISINGH88](https://github.com/PRAKRITISINGH88).
